@@ -11,3 +11,7 @@ new changes in develop
 another commit
 
 third
+
+adding bugfix
+
+new bug fix
