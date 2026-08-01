@@ -13,3 +13,5 @@ another commit
 third
 
 adding bugfix
+
+new bug fix
